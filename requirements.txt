@@ -1,0 +1,7 @@
+numpy>=1.24,<3
+opencv-python>=4.8
+scipy>=1.10
+tqdm>=4.65
+# Install PyTorch for your CUDA/CPU platform first: https://pytorch.org/get-started/locally/
+torch>=2.1
+
