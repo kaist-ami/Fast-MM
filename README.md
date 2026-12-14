@@ -135,7 +135,7 @@ FFmpeg encodes RGB H.264 so odd widths/heights are preserved. Before model infer
 
 ## ⚖️ License
 
-Fast-MM code is released under the [Apache License 2.0](LICENSE). Bundled third-party components retain their original licenses as provided in their respective directories.
+The Fast-MM source code and both pretrained models are released under the [MIT License](LICENSE).
 
 ## Citation
 
