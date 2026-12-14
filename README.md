@@ -135,9 +135,7 @@ FFmpeg encodes RGB H.264 so odd widths/heights are preserved. Before model infer
 
 ## License
 
-The original Fast-MM source code and both pretrained models in this version are released under the [PolyForm Noncommercial License 1.0.0](LICENSE).
-
-**Academic and research use is permitted for noncommercial purposes. Commercial use is not permitted.**
+The Fast-MM source code and pretrained models are available for noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE).
 
 Portions of the model code shared with [Deep-Motion-Mag-Pytorch](https://github.com/kaist-ami/Deep-Motion-Mag-Pytorch) retain their [original MIT license](THIRD_PARTY_NOTICES.md).
 
