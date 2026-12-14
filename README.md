@@ -133,6 +133,10 @@ outputs/example/20260807_193015_example_butter_0p01-0p1cyps_1p2-12Hz_x10.mp4
 
 FFmpeg encodes RGB H.264 so odd widths/heights are preserved. Before model inference, frames are symmetrically mirror-padded to at least `32×32` and to the architecture's required spatial multiple. Output is cropped back to the original dimensions.
 
+## ⚖️ License
+
+Fast-MM code is released under the [Apache License 2.0](LICENSE). Bundled third-party components retain their original licenses as provided in their respective directories.
+
 ## Citation
 
 ```bibtex
