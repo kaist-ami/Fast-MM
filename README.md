@@ -133,9 +133,13 @@ outputs/example/20260807_193015_example_butter_0p01-0p1cyps_1p2-12Hz_x10.mp4
 
 FFmpeg encodes RGB H.264 so odd widths/heights are preserved. Before model inference, frames are symmetrically mirror-padded to at least `32×32` and to the architecture's required spatial multiple. Output is cropped back to the original dimensions.
 
-## ⚖️ License
+## License
 
-The Fast-MM source code and both pretrained models are released under the [MIT License](LICENSE).
+The original Fast-MM source code and both pretrained models in this version are released under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+
+**Academic and research use is permitted for noncommercial purposes. Commercial use is not permitted.**
+
+Portions of the model code shared with [Deep-Motion-Mag-Pytorch](https://github.com/kaist-ami/Deep-Motion-Mag-Pytorch) retain their [original MIT license](THIRD_PARTY_NOTICES.md).
 
 ## Citation
 
